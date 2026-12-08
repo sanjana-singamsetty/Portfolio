@@ -889,6 +889,13 @@ main {
   border-radius: 999px;
 }
 
+.timeline-client {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-style: italic;
+  margin-bottom: 0.75rem;
+}
+
 .timeline-card ul {
   margin-bottom: 1.25rem;
 }
@@ -1075,6 +1082,10 @@ main {
   background: linear-gradient(135deg, #fdf2f8 0%, #ede9fe 55%, #eef2ff 100%);
 }
 
+.cover-pal {
+  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 55%, #eef2ff 100%);
+}
+
 .cover-glow {
   position: absolute;
   width: 180px;
@@ -1098,6 +1109,12 @@ main {
   right: -30px;
 }
 
+.cover-pal .cover-glow {
+  background: #4ade80;
+  top: -30px;
+  right: -30px;
+}
+
 .project-card:hover .cover-glow {
   opacity: 0.75;
   transform: scale(1.15);
@@ -1112,6 +1129,7 @@ main {
 
 .cover-react .cover-icon { color: #6366f1; }
 .cover-smart .cover-icon { color: #e879a0; }
+.cover-pal .cover-icon { color: #16a34a; }
 
 .project-card:hover .cover-icon {
   transform: scale(1.12) translateY(-2px);
